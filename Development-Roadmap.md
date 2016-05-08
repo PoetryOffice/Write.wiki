@@ -32,9 +32,7 @@
  * Page number
  * Word count
 * Will support
- * [sxw import](https://github.com/PoetryOffice/Write/issues/29)
- * [doc import](https://github.com/PoetryOffice/Write/issues/25)
- * [docx import](https://github.com/PoetryOffice/Write/issues/12)
+ * [odf import](https://github.com/PoetryOffice/Write/issues/21)
 * [Write will be able to:](https://github.com/PoetryOffice/Write/issues/42)
  * Create numbered Bulletpoints
  * Make text underlined
@@ -47,10 +45,11 @@
 ### Work on Write (and OfficeCore if needed)
 
 * Will support:
+ * [sxw import](https://github.com/PoetryOffice/Write/issues/29)
+ * [doc import](https://github.com/PoetryOffice/Write/issues/25)
+ * [docx import](https://github.com/PoetryOffice/Write/issues/12)
  * [rtfd import](https://github.com/PoetryOffice/Write/issues/30)
- * [odf import](https://github.com/PoetryOffice/Write/issues/21)
  * [wps import](https://github.com/PoetryOffice/Write/issues/19)
  * [abw import](https://github.com/PoetryOffice/Write/issues/16)
  * [wpd import](https://github.com/PoetryOffice/Write/issues/15)
  * [pdf export](https://github.com/PoetryOffice/Write/issues/11)
-
