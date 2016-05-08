@@ -2,6 +2,6 @@
 
 Development Roadmap
 
-Initial Ideas
+[Initial Ideas](https://github.com/PoetryOffice/Write/wiki/Initial-Ideas)
 
 Name suggestions
