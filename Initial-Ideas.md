@@ -1,5 +1,3 @@
-# Initial Ideas
-
 ## Suggestion One
 > As a complete newcomer and someone who is new to using Haiku but very interested in the project, here’s how I see development of office software for Haiku. (I write it separately so that not to spoil the previously written material, and to outline my personal vision wholly).
 
